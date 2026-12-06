@@ -7,8 +7,7 @@ Presentasi tugas akhir Proyek 2 D4 Teknik Informatika ULBI Bandung dalam format 
 ## 📌 Identitas Presentasi
 
 - **Judul:** Rancang Bangun CRootAgent: Agen Kecerdasan Buatan Berbasis CLI Ultra-Ringan dengan Multi-API Session dan Orkestrasi Perkakas Pengembang Berbasis Rust
-- **Penyusun:** Ahmad Zakky Nurfauzan
-- **NPM:** 714250028
+- **Penyusun:** Ahmad Zakky Nurfauzan (NPM: 714250028) & Izat Ibrahimovic Irawan (NPM: 714250024)
 - **Program Studi:** Sarjana Terapan Teknik Informatika (D4TI)
 - **Institusi:** Universitas Logistik dan Bisnis Internasional (ULBI), Bandung, 2026
 

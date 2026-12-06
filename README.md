@@ -1,42 +1,28 @@
-# Presentasi CRootAgent (3D Spatial Deck) 📽️
+# Presentasi Lontar v1.3 (Spatial 3D Deck)
 
-Presentasi tugas akhir Proyek 2 D4 Teknik Informatika ULBI Bandung dalam format **spasial 3D berbasis CSS murni** mengikuti standar dan konvensi **[crootss.if.co.id](https://crootss.if.co.id)**.
+Presentasi Proyek 2 D4 Teknik Informatika ULBI Bandung dalam format spasial 3D berbasis CSS transforms murni menggunakan engine **[crootss](https://crootss.if.co.id)** dengan palet selaras Lontar (`Carbon Ash + Coral Sand` dengan tombol ganti tema Terang/Gelap).
 
----
+## Identitas Presentasi
 
-## 📌 Identitas Presentasi
-
-- **Judul:** Rancang Bangun CRootAgent: Agen Kecerdasan Buatan Berbasis CLI Ultra-Ringan dengan Multi-API Session dan Orkestrasi Perkakas Pengembang Berbasis Rust
+- **Judul:** Ekosistem Lontar v1.3 (CRootAgent): Agen Coding CLI Ultra-Ringan Rust, Web Console, & Android Native
 - **Penyusun:** Ahmad Zakky Nurfauzan (NPM: 714250028) & Izat Ibrahimovic Irawan (NPM: 714250024)
-- **Program Studi:** Sarjana Terapan Teknik Informatika (D4TI)
-- **Institusi:** Universitas Logistik dan Bisnis Internasional (ULBI), Bandung, 2026
+- **Dosen Pembimbing:** Rolly Maulana Awangga, S.T., M.T., CAIP.
+- **Program Studi:** Sarjana Terapan Teknik Informatika (D4TI), ULBI Bandung, 2026
 
----
-
-## 🚀 Cara Menjalankan Presentasi Secara Lokal
-
-Karena presentasi menggunakan ES Module (`<script type="module">`), browser memerlukan server HTTP lokal:
+## Cara Menjalankan Secara Lokal
 
 ```bash
-# Menggunakan Python
-python3 -m http.server 8080
-
-# Buka di browser:
-# http://localhost:8080
+python3 -m http.server 8081
+# Buka: http://localhost:8081
 ```
 
----
+## Akses Online
 
-## 🎮 Kontrol Navigasi
+- https://crootagent.github.io/presentasi/
 
-- **Panah Kanan ($\rightarrow$) / Spasi:** Terbang ke slide / node berikutnya di ruang 3D.
-- **Panah Kiri ($\leftarrow$):** Kembali ke slide / node sebelumnya.
-- **Esc:** Kembali ke *Big Picture Overview* (Peta Konsep).
-- **Klik pada Kartu Peta:** Kamera 3D langsung terbang memperbesar ke bagian yang diklik.
-- **HUD Kontrol:** Tersedia tombol visual di pojok kanan bawah layar.
+## Kontrol Navigasi
 
----
-
-## 📄 Lisensi
-
-Materi ini dilisensikan di bawah **GNU General Public License v3.0 (GPL-3.0)**.
+- **Panah Kanan / Spasi:** Pindah ke slide berikutnya.
+- **Panah Kiri:** Kembali ke slide sebelumnya.
+- **Esc atau tombol Peta:** Buka peta overview 3D seluruh slide.
+- **Tombol Terang / Gelap:** Mengganti tema visual deck.

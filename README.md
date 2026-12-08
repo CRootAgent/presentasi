@@ -1,10 +1,10 @@
-# Presentasi Lontar v3.1 (Spatial 3D Deck)
+# Presentasi Lontar v3.2 (Spatial 3D Deck)
 
 Presentasi Proyek 2 D4 Teknik Informatika ULBI Bandung dalam format spasial 3D berbasis CSS transforms murni menggunakan engine **[crootss](https://crootss.if.co.id)** dengan palet selaras Lontar (`Carbon Ash + Coral Sand` dengan tombol ganti tema Terang/Gelap).
 
 ## Identitas Presentasi
 
-- **Judul:** Ekosistem Lontar v3.1 (CRootAgent): Agen Coding CLI Ultra-Ringan Rust, Web Console, & Android Native
+- **Judul:** Ekosistem Lontar v3.2 (CRootAgent): Agen Coding CLI Ultra-Ringan Rust, Web Console, & Android Native
 - **Penyusun:** Ahmad Zakky Nurfauzan (NPM: 714250028) & Izat Ibrahimovic Irawan (NPM: 714250024)
 - **Dosen Pembimbing:** Rolly Maulana Awangga, S.T., M.T., CAIP.
 - **Program Studi:** Sarjana Terapan Teknik Informatika (D4TI), ULBI Bandung, 2026
